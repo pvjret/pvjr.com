@@ -12,6 +12,7 @@ if (!self.__WB_pmw) { self.__WB_pmw = function(obj) { this.__WB_source = obj; re
 
 (function(document, window, $){
     $(document).ready(function(){
+        if (!$.fn.slick || !$(".slider").length) return;
         $(".slider").slick({
 
             prevArrow: '.slider-container .prev',
